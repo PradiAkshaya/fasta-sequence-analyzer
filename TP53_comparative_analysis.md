@@ -65,12 +65,11 @@ Three nucleotide substitutions were identified within the annotated TP53 coding 
 
 All three substitutions correspond to the third nucleotide of their respective codons.
 
-### Preliminary Interpretation
-
-The identical human and chimpanzee protein sequences suggest that these nucleotide substitutions may be synonymous substitutions, meaning they do not change the encoded amino acids.
+### Interpretation
+Codon-level analysis confirmed that all three nucleotide substitutions are synonymous. Each substitution preserves the encoded amino acid, proline, and therefore does not alter the predicted TP53 protein sequence.
 
  
-## Step 7: Preliminary Conclusion
+## Step 7: Summary of Findings
 
 The comparison of human and chimpanzee TP53 sequences revealed:
 
