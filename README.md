@@ -25,9 +25,11 @@ The search identified highly similar human TP53 transcript records and a closely
 
 The results indicate strong sequence similarity and conservation among the selected records.
 
-## Files
+ ## Files
+
 - TP53_annotation.md: Search parameters, annotation table, and interpretation.
-- BLAST results (.txt): Original BLAST search output.
+- TP53_BLAST_Results (1).txt: Original BLAST search output.
+- TP53_comparative_analysis.md: Comparative analysis of TP53 sequences.
 
 ## Conclusion
 The database search identified closely related TP53 sequences and demonstrated high sequence similarity among the selected records.
