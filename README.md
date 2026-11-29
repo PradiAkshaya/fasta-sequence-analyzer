@@ -26,7 +26,7 @@ The search identified highly similar human TP53 transcript records and a closely
 The results indicate strong sequence similarity and conservation among the selected records.
 
  ## Files
-
+TP53_EMBOSS_Needle_Alignment.txt.out: Original EMBOSS Needle pairwise alignment output comparing human and chimpanzee TP53 sequences.
 - TP53_annotation.md: Search parameters, annotation table, and interpretation.
 - TP53_BLAST_Results (1).txt: Original BLAST search output.
 - TP53_comparative_analysis.md: Comparative analysis of TP53 sequences.
