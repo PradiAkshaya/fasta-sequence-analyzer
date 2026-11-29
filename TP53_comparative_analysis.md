@@ -1,7 +1,7 @@
 # Human vs Chimpanzee TP53 Sequence Analysis
 
 ## Step 1: Sequence Alignment
-Human TP53 and Chimpanzee TP53 mRNA sequences were compared using BLAST.
+Human TP53 and Chimpanzee TP53 mRNA sequences were compared using EMBOSS Needle for global pairwise sequence alignment.
 
 **Alignment results:**
 - Identity: 2499/2537 (98.5%)
@@ -39,8 +39,7 @@ A total of 13 nucleotide substitutions were identified in the alignment.
 - Coding substitutions: 3
 - Outside CDS: 10
 
-Further analysis is required to determine the effects of coding substitutions on the TP53 protein.
-
+ 
 ## Step 5: TP53 Protein Sequence Comparison
 
 The predicted TP53 protein sequences of Homo sapiens and Pan troglodytes were compared.
@@ -54,7 +53,7 @@ The predicted TP53 protein sequences of Homo sapiens and Pan troglodytes were co
 - Protein sequence identity: 100%.
 - No amino-acid differences were observed.
 
-## Step 6: Preliminary Codon-Level Analysis
+## Step 6: Codon-Level Analysis
 
 Three nucleotide substitutions were identified within the annotated TP53 coding regions.
 
@@ -70,19 +69,18 @@ All three substitutions correspond to the third nucleotide of their respective c
 
 The identical human and chimpanzee protein sequences suggest that these nucleotide substitutions may be synonymous substitutions, meaning they do not change the encoded amino acids.
 
-Exact codon-level verification is required to confirm this interpretation.
-
+ 
 ## Step 7: Preliminary Conclusion
 
 The comparison of human and chimpanzee TP53 sequences revealed:
 
-1. 98.5% nucleotide sequence identity in the reported BLAST alignment.
+1. 98.5% nucleotide sequence identity in the EMBOSS Needle global alignment.
 2. 13 identified nucleotide substitutions.
 3. Three substitutions within the annotated coding regions.
 4. Ten substitutions outside the annotated coding regions.
 5. Identical predicted TP53 protein sequences in the two records.
 
-Further analysis is needed to verify individual codon changes and investigate the biological significance of the nucleotide differences.
+ 
 
 ## Step 8: Verified Codon Analysis
 
@@ -129,7 +127,7 @@ DRRTEEENLRKKGEPHHELPPGSTKRALPNNTSSSPQPKKKPLDGEYFTLQIRGRERFEMFRELNEALEL
 KDAQAGKEPGGSRAHSSHLKSKKGQSTSRHKKLMFKTEGPDSD
 ```
 **Chimpanzee TP53 Protein FASTA**
-
+```fasta
 >XP_001172077.2 cellular tumor antigen p53 isoform X2 [Pan troglodytes]
 MEEPQSDPSVEPPLSQETFSDLWKLLPENNVLSPLPSQAMDDLMLSPDDIEQWFTEDPGPDEAPRMPEAA
 PPVAPAPAAPTPAAPAPAPSWPLSSSVPSQKTYQGSYGFRLGFLHSGTAKSVTCTYSPALNKMFCQLAKT
@@ -137,3 +135,4 @@ CPVQLWVDSTPPPGTRVRAMAIYKQSQHMTEVVRRCPHHERCSDSDGLAPPQHLIRVEGNLRVEYLDDRN
 TFRHSVVVPYEPPEVGSDCTTIHYNYMCNSSCMGGMNRRPILTIITLEDSSGNLLGRNSFEVRVCACPGR
 DRRTEEENLRKKGEPHHELPPGSTKRALPNNTSSSPQPKKKPLDGEYFTLQIRGRERFEMFRELNEALEL
 KDAQAGKEPGGSRAHSSHLKSKKGQSTSRHKKLMFKTEGPDSD
+```
