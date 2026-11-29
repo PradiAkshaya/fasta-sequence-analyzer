@@ -27,7 +27,7 @@ The BLASTN search identified highly similar TP53 sequences, primarily from human
 
 Human TP53 transcript records showed up to 100% identity, while the chimpanzee TP53 transcript showed 99.36% identity with 100% query coverage.
 
-These findings indicate strong sequence conservation between the selected records. The query's own 100% match is a self-match and should not be considered independent confirmation.
+These findings indicate strong sequence conservation between the selected records. The query's own 100% match is a self-match and should not be considered independent confirmation .
 
 ## 4. Conclusion
 
