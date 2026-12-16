@@ -1,38 +1,49 @@
-# TP53 Database Search and Sequence Annotation
 
-## Project Overview
-This project uses the NCBI BLASTN tool to identify and compare nucleotide sequences related to the human TP53 gene.
+# Scripted Bioinformatics Analysis Pipeline
 
-## Objective
-To search a public nucleotide database, identify similar sequences, and interpret the results based on sequence identity, query coverage, and E-value.
+## Overview
+This project automates the analysis of multiple DNA sequences in FASTA format using Python.
 
-## Tools and Database
-- Database: NCBI Core Nucleotide (core_nt)
-- Tool: NCBI BLASTN
-- Query accession: NM_000546.6
-- Query length: 2512 bp
+It processes three FASTA files, performs sequence analysis, generates individual reports, and combines the results into one summary report.
 
-## Methodology
-1. Selected the human TP53 transcript sequence (NM_000546.6).
-2. Submitted the nucleotide sequence to NCBI BLASTN.
-3. Searched against the Core Nucleotide database.
-4. Examined the resulting sequence matches.
-5. Compared query coverage, percentage identity, and E-values.
-6. Prepared an annotation table containing selected matching sequences and their interpretations.
+## Pipeline Steps
+1. Reads the input FASTA files.
+2. Runs the sequence analyzer on each file.
+3. Calculates sequence length, GC content, and nucleotide composition.
+4. Generates individual CSV reports.
+5. Combines all individual reports into one combined CSV report.
+6. Stores all reports in the results folder.
 
-## Results
-The search identified highly similar human TP53 transcript records and a closely related chimpanzee TP53 transcript.
+## Input Files
+- ecoli.fasta
+- human_TP53.fasta
+- chimpanzee_TP53.fasta
 
-The results indicate strong sequence similarity and conservation among the selected records.
+## Output
+The results folder contains:
+- ecoli_report.csv
+- human_TP53_report.csv
+- chimpanzee_TP53_report.csv
+- combined_report.csv
 
- ## Files
-TP53_EMBOSS_Needle_Alignment.txt.out: Original EMBOSS Needle pairwise alignment output comparing human and chimpanzee TP53 sequences.
-- TP53_annotation.md: Search parameters, annotation table, and interpretation.
-- TP53_BLAST_Results (1).txt: Original BLAST search output.
-- TP53_comparative_analysis.md: Comparative analysis of TP53 sequences.
+## Requirements
+- Python 3
+- No external libraries required.
 
-## Conclusion
-The database search identified closely related TP53 sequences and demonstrated high sequence similarity among the selected records.
+## How to Run
+Open the project folder in Command Prompt and execute:
 
-## Reference
-NCBI BLAST: https://blast.ncbi.nlm.nih.gov/Blast.cgi
+```bash
+py pipeline.py
+```
+
+## Project Files
+- `pipeline.py` - Runs the complete analysis pipeline.
+- `sequence_analyzer.py` - Performs DNA sequence analysis.
+- `ecoli.fasta` - E. coli DNA sequence data.
+- `human_TP53.fasta` - Human TP53 sequence data.
+- `chimpanzee_TP53.fasta` - Chimpanzee TP53 sequence data.
+- `results/` - Stores individual and combined CSV reports.
+
+## Reproducibility
+The pipeline can be executed again using the same input files and Python environment to regenerate the analysis reports.
